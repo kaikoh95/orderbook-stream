@@ -1,0 +1,27 @@
+{
+  "name": "orderbook-stream",
+  "version": "1.0.0",
+  "description": "Stream live orderbook L2 data from crypto exchanges",
+  "main": "index.js",
+  "bin": {
+    "orderbook-stream": "./bin/orderbook-stream.js"
+  },
+  "scripts": {
+    "test": "node bin/orderbook-stream.js --help && echo 'Tests passed'"
+  },
+  "keywords": [
+    "orderbook",
+    "trading",
+    "crypto",
+    "websocket",
+    "binance"
+  ],
+  "author": "Maine Klaw",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3",
+    "ws": "^8.19.0"
+  }
+}
